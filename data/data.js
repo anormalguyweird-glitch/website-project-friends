@@ -1,0 +1,26 @@
+let data = [
+    {
+        bookName:"",
+        description:"",
+        author:"",
+        imageURL:"",
+    },
+    {
+        bookName:"",
+        description:"",
+        author:"",
+        imageURL:"",
+    },
+    {
+        bookName:"",
+        description:"",
+        author:"",
+        imageURL:"",
+    },
+    {
+        bookName:"",
+        description:"",
+        author:"",
+        imageURL:"",
+    },
+]
